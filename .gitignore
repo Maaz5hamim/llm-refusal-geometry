@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environments
+.env
+**/.env
+
+# macOS
+.DS_Store
+
+# Large cached artifacts (regenerable — excluded from version control)
+pipeline/runs/**/*.pt
+pipeline/runs/**/*.bin
+
+# LoRA weights (large; not needed for reproducibility)
+pipeline/runs/**/lora_weights/
+
+# Jupyter
+.ipynb_checkpoints/
